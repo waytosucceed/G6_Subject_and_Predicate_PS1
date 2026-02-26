@@ -1,0 +1,221 @@
+{
+  "heading": "G6_Subject and Predicate_(MCQs)",
+  "topics": [
+    {
+      "heading": "Subject and Predicate",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Identify the simple subject in the sentence:<br>Across the field, the frightened horses ran wildly."],
+    "options": [
+      { "text": "frightened" },
+      { "text": "horses" },
+      { "text": "field" },
+      { "text": "ran" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Identify the simple predicate in the sentence:<br>The determined climber reached the icy summit."],
+    "options": [
+      { "text": "icy summit" },
+      { "text": "reached" },
+      { "text": "climber" },
+      { "text": "the icy summit" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Fill in the blank:<br>The noisy crowd _______ as the concert ended."],
+    "options": [
+      { "text": "crowd" },
+      { "text": "loudly" },
+      { "text": "cheered" },
+      { "text": "the concert ended" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["In the sentence \"The basket of apples fell off the table,\" the simple subject is \"basket.\""],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Identify the simple subject in the sentence:<br>During the storm, a branch from the tree crashed onto the road."],
+    "options": [
+      { "text": "branch" },
+      { "text": "tree" },
+      { "text": "road" },
+      { "text": "storm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Identify the simple predicate in the sentence:<br>The ancient bell echoed through the valley."],
+    "options": [
+      { "text": "echoed" },
+      { "text": "valley" },
+      { "text": "ancient bell" },
+      { "text": "through the valley" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Fill in the blank:<br>The shy kitten _______ under the sofa."],
+    "options": [
+      { "text": "the shy kitten" },
+      { "text": "under the sofa" },
+      { "text": "hid" },
+      { "text": "sofa" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["In the sentence \"The letters on the desk were unreadable,\" the simple predicate is \"were.\""],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Identify the simple subject in the sentence:<br>The leader of the choir raised her hands."],
+    "options": [
+      { "text": "choir" },
+      { "text": "hands" },
+      { "text": "leader" },
+      { "text": "raised" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Identify the simple predicate in the sentence:<br>After the race, the exhausted runner collapsed."],
+    "options": [
+      { "text": "exhausted" },
+      { "text": "runner" },
+      { "text": "after the race" },
+      { "text": "collapsed" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["In the sentence \"The painting on the wall amazed the visitors,\" the simple subject is \"wall.\""],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["Identify the simple subject in the sentence:<br>Several pages of the report were missing."],
+    "options": [
+      { "text": "report" },
+      { "text": "pages" },
+      { "text": "several" },
+      { "text": "missing" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Identify the simple predicate in the sentence:<br>The frightened child clung to her mother."],
+    "options": [
+      { "text": "clung" },
+      { "text": "frightened" },
+      { "text": "her mother" },
+      { "text": "child" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["In the sentence \"The keys near the door jingled softly,\" the simple subject is \"keys.\""],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Identify the simple subject in the sentence:<br>A pile of old newspapers blocked the doorway."],
+    "options": [
+      { "text": "pile" },
+      { "text": "newspapers" },
+      { "text": "doorway" },
+      { "text": "blocked" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["Identify the simple predicate in the sentence:<br>The clever detective solved the mystery."],
+    "options": [
+      { "text": "detective" },
+      { "text": "solved" },
+      { "text": "the mystery" },
+      { "text": "clever" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["In the sentence \"The sound of the bell startled everyone,\" the simple predicate is \"startled.\""],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Which word best fits the sentence?<br>The school rewarded her for her _______ in arriving early every day."],
+    "options": [
+      { "text": "peeling" },
+      { "text": "punctuality" },
+      { "text": "acceptance" },
+      { "text": "point" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which word means \"the act of agreeing to or approving something\"?"],
+    "options": [
+      { "text": "peeling" },
+      { "text": "sink" },
+      { "text": "acceptance" },
+      { "text": "point" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["Choose the correct meaning of the word peeling in the sentence:<br>The peeling wallpaper made the room look untidy."],
+    "options": [
+      { "text": "being on time" },
+      { "text": "sharp end" },
+      { "text": "washing basin" },
+      { "text": "coming off in thin layers" }
+    ],
+    "answer": 3
+  }
+]
+
+    }
+  ]
+}
